@@ -1,0 +1,21 @@
+# Ignore Terraform folder (if not already managed)
+infra/terraform/
+infra/*.exe
+
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Ignore executables
+*.exe
+
+# Ignore crash logs
+crash.log
+
+# Ignore VS Code or IDE settings
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
